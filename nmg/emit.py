@@ -67,7 +67,7 @@ def render_split(doc: DconfDoc) -> dict[str, str]:
 
     default_lines = [
         HEADER,
-        "{ ... }:",
+        "{ _ }:",
         "",
         "{",
         "  imports = [",

@@ -112,7 +112,7 @@ nmg: wrote 18 files to ~/nixos-config/home/stefan-hacks/gnome/
 
 ```nix
 # home.nix
-{ ... }:
+{ _ }:
 {
   imports = [
     ./gnome    # generated with -s/--split
